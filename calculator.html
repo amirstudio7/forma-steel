@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>حاسبة أوزان المعادن — فورما</title>
+<meta name="description" content="حاسبة أوزان المعادن: صفائح ومواسير وقضبان وزوايا بكثافات الحديد الكربوني والستانلس والألومنيوم والنحاس.">
+<meta name="theme-color" content="#FF6422">
+<meta property="og:title" content="حاسبة أوزان المعادن — فورما">
+<meta property="og:description" content="حاسبة أوزان المعادن: صفائح ومواسير وقضبان وزوايا بكثافات الحديد الكربوني والستانلس والألومنيوم والنحاس.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/forma.css">
+
+<script src="assets/js/site.js" defer></script><script src="assets/js/calc.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main" style="position:absolute;inset-inline-start:-9999px">تجاوز إلى المحتوى</a>
+<header class="hdr hdr--over" id="hdr">
+ <div class="hdr-in">
+  <a class="logo" href="index.html" aria-label="فورما للصناعات المعدنية"><svg class="lf" viewBox="0 0 40 56" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lfm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9ECEF"/><stop offset=".34" stop-color="#A6ADB8"/>
+      <stop offset=".62" stop-color="#6E7681"/><stop offset="1" stop-color="#C3C8CE"/>
+    </linearGradient>
+    <linearGradient id="lff" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A55"/><stop offset="1" stop-color="#FF6422"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 4H34V14H16V24H28V32H16V52H6Z" fill="url(#lfm)"/>
+  <path d="M26 4H34V14H26Z" fill="url(#lff)"/>
+  <path d="M22 24H28V32H22Z" fill="#1746D1"/>
+  <path d="M16 4V52" stroke="#20242D" stroke-opacity=".35" stroke-width="1"/>
+  <path d="M6 4H34V14H16V24H28V32H16V52H6Z" fill="none" stroke="#FF6422" stroke-width="1.1"/>
+  <path d="M6 4H34" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1"/>
+</svg><span class="wm"><b>فورما</b><span>للصناعات المعدنية</span></span></a>
+  <nav class="nav" aria-label="التنقل الرئيسي">
+   <a href="index.html">الرئيسية</a><a href="capabilities.html" aria-current="page">القدرات</a><a href="products.html">المنتجات</a><a href="projects.html">المشاريع</a><a href="equipment.html">المعدات</a><a href="about.html">المصنع</a><a href="contact.html">التواصل</a>
+   <span class="lang" role="group" aria-label="اللغة">
+    <a href="#" aria-current="true">ع</a>
+    <a href="en/capabilities.html">EN</a>
+   </span>
+   <a class="btn" href="rfq.html">اطلب عرض سعر
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+   </a>
+  </nav>
+  <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><i></i></button>
+ </div>
+ <div id="mnav" hidden style="background:#101216;color:#F4F3EF;padding:16px var(--pad) 22px">
+  <a href="index.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">الرئيسية</a><a href="capabilities.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">القدرات</a><a href="products.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">المنتجات</a><a href="projects.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">المشاريع</a><a href="equipment.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">المعدات</a><a href="about.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">المصنع</a><a href="contact.html" style="display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:17px">التواصل</a>
+  <div style="display:flex;gap:10px;margin-top:16px">
+   <a class="btn" href="rfq.html">اطلب عرض سعر</a>
+   <a class="btn btn--ghost" href="calculator.html">حاسبة الوزن</a>
+  </div>
+ </div>
+</header>
+<section class="ph ph--blue">
+ <div class="ph-bg"><svg viewBox="0 0 1400 700" xmlns="http://www.w3.org/2000/svg" role="img" class="" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><radialGradient id="bg098f6b" cx=".32" cy=".28" r=".95"><stop offset="0" stop-color="#131b22"/><stop offset="1" stop-color="#0b0d11"/></radialGradient><linearGradient id="mg098f6b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f2"/><stop offset=".28" stop-color="#A6ADB8"/><stop offset=".55" stop-color="#5c646f"/><stop offset=".72" stop-color="#A6ADB8"/><stop offset="1" stop-color="#7d858f"/></linearGradient>
+<rect width="1400" height="700" fill="url(#bg098f6b)"/>
+<g stroke="#ffffff" stroke-opacity=".07" stroke-width="1"><line x1="0" y1="117" x2="1400" y2="117"/><line x1="0" y1="233" x2="1400" y2="233"/><line x1="0" y1="350" x2="1400" y2="350"/><line x1="0" y1="467" x2="1400" y2="467"/><line x1="0" y1="583" x2="1400" y2="583"/><line x1="233" y1="0" x2="233" y2="700"/><line x1="467" y1="0" x2="467" y2="700"/><line x1="700" y1="0" x2="700" y2="700"/><line x1="933" y1="0" x2="933" y2="700"/><line x1="1167" y1="0" x2="1167" y2="700"/></g>
+<rect x="280" y="210" width="840" height="364" fill="url(#mg098f6b)" opacity=".9"/>
+<ellipse cx="700" cy="210" rx="420" ry="49" fill="#b6bcc3"/>
+<circle cx="588" cy="336" r="70" fill="#0d1117" stroke="#FFD447" stroke-width="2"/>
+<line x1="588" y1="336" x2="616" y2="315" stroke="#FFD447" stroke-width="2"/>
+<g stroke="#FF6422" stroke-width="2" opacity=".8"><line x1="280" y1="490" x2="1120" y2="490"/></g></svg></div>
+ <div class="wrap"><div class="ph-in">
+  <span class="crumb">الرئيسية / حاسبة الأوزان</span>
+  <span class="eyebrow" style="grid-column:1/-1;margin-bottom:10px">أداة هندسية</span>
+  <h1 class="disp h1" style="font-size:clamp(38px,6.6vw,110px)">حاسبة أوزان المعادن.</h1>
+  <p class="ph-note">ثمانية أشكال، أربع خامات، وحدات بالمليمتر. النتيجة بالكيلوجرام والطن مع المعادلة والكثافة المستخدمة ظاهرة أمامك.</p>
+ </div></div>
+</section><section class="sec" id="calcApp"><div class="wrap">
+ <div class="calc">
+  <div class="calc-form">
+   <div class="shape-tabs" role="tablist" aria-label="الشكل"><button class="shape-tab" data-shape="plate" aria-selected="true">صفيحة / لوح</button><button class="shape-tab" data-shape="pipe" aria-selected="false">ماسورة دائرية</button><button class="shape-tab" data-shape="sq" aria-selected="false">ماسورة مربعة</button><button class="shape-tab" data-shape="rect" aria-selected="false">ماسورة مستطيلة</button><button class="shape-tab" data-shape="bar" aria-selected="false">قضيب دائري</button><button class="shape-tab" data-shape="flat" aria-selected="false">قضيب مسطح</button><button class="shape-tab" data-shape="angle" aria-selected="false">زاوية</button><button class="shape-tab" data-shape="hex" aria-selected="false">قضيب سداسي</button></div>
+   <div class="calc-grid" id="calcFields"></div>
+   <div class="calc-grid" style="margin-top:12px">
+    <div class="field"><label for="calcMat">الخامة</label><select id="calcMat"><option value="carbon">الحديد الكربوني — 7,850 kg/m³</option><option value="stainless">الستانلس ستيل — 8,000 kg/m³</option><option value="aluminium">الألومنيوم — 2,700 kg/m³</option><option value="copper">النحاس — 8,960 kg/m³</option></select></div>
+    <div class="field"><label for="calcQty">عدد القطع</label><input id="calcQty" type="number" min="1" step="1" value="1"></div>
+    <div class="field field--wide"><label for="calcPrice">سعر الكيلوجرام بالريال (اختياري)</label><input id="calcPrice" type="number" min="0" step="0.1" value="0" placeholder="0.00"></div>
+   </div>
+   <p class="small" style="margin-top:14px">كل الأبعاد بالمليمتر. الحاسبة لا تحفظ أي بيانات ولا ترسلها.</p>
+  </div>
+  <aside class="calc-out">
+   <span class="eyebrow" style="margin-bottom:14px">النتيجة</span>
+   <div class="res-row res-row--big"><span>إجمالي الوزن</span><b><span id="outKg">0</span> <small style="font-size:.42em">kg</small></b></div>
+   <div class="res-row"><span>بالطن</span><b><span id="outT">0</span> <small style="font-size:.42em">t</small></b></div>
+   <div class="res-row"><span>وزن القطعة</span><b><span id="outUnit">0</span> <small style="font-size:.42em">kg</small></b></div>
+   <div class="res-row"><span>تكلفة الخامة التقديرية</span><b><span id="outCost">—</span> <small style="font-size:.42em">SAR</small></b></div>
+   <div class="res-row"><span>الكثافة المستخدمة</span><b><span id="outDensity">7,850</span> <small style="font-size:.42em">kg/m³</small></b></div>
+   <div class="formula"><b style="color:var(--yellow)">المعادلة</b><br><span id="outFormulaLabel">—</span><br><span id="outFormula" style="opacity:.75">—</span></div>
+   <p class="small" style="margin-top:14px;opacity:.55">الوزن نظري باستخدام كثافات تقريبية. لا يشمل الهالك أو تكاليف التصنيع أو النقل.</p>
+  </aside>
+ </div>
+ <div class="two" style="margin-top:clamp(34px,5vw,64px)">
+  <div class="col-6">
+   <h3 class="disp h3" style="margin:0 0 12px">الكثافات المستخدمة</h3>
+   <table class="spec"><thead><tr><th>الخامة</th><th>الكثافة</th><th>g/cm³</th><th>الدرجات</th></tr></thead>
+   <tbody><tr><td>الحديد الكربوني</td><td class="num">7,850 kg/m³</td><td class="num">7.850 g/cm³</td><td>S235JR / S355JR / A36</td></tr><tr><td>الستانلس ستيل</td><td class="num">8,000 kg/m³</td><td class="num">8.000 g/cm³</td><td>304 / 316L</td></tr><tr><td>الألومنيوم</td><td class="num">2,700 kg/m³</td><td class="num">2.700 g/cm³</td><td>6061-T6 / 5083</td></tr><tr><td>النحاس</td><td class="num">8,960 kg/m³</td><td class="num">8.960 g/cm³</td><td>C11000</td></tr></tbody></table>
+  </div>
+  <div class="col-6">
+   <h3 class="disp h3" style="margin:0 0 12px">الافتراضات</h3>
+   <ul style="padding-inline-start:18px;line-height:1.9;font-size:14.5px">
+    <li>الأبعاد بالمليمتر، والنتيجة بالكيلوجرام.</li>
+    <li>الحجم يُحسب بالمتر المكعب ثم يُضرب في الكثافة (كجم/م³).</li>
+    <li>الماسورة تُحسب بطرح المقطع الداخلي من الخارجي، دون اعتبار لنصف قطر الحواف.</li>
+    <li>الوزن نظري ولا يشمل تفاوت الدرفلة أو الهالك أو اللحام.</li>
+    <li>سعر الكيلوجرام الذي تدخله يخصك وحدك ولا يُرسل إلى أي جهة.</li>
+   </ul>
+   <div class="notice" style="margin-top:16px">للتقدير الأولي فقط. التسعير الفعلي يعتمد على الخامة والسماكة والمقاسات وتوفر المخزون.</div>
+  </div>
+ </div>
+</div></section><footer class="ftr">
+ <div class="wrap">
+  <div class="ftr-top">
+   <div class="ftr-col">
+    <a class="logo" href="index.html" aria-label="فورما للصناعات المعدنية"><svg class="lf" viewBox="0 0 40 56" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lfm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9ECEF"/><stop offset=".34" stop-color="#A6ADB8"/>
+      <stop offset=".62" stop-color="#6E7681"/><stop offset="1" stop-color="#C3C8CE"/>
+    </linearGradient>
+    <linearGradient id="lff" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A55"/><stop offset="1" stop-color="#FF6422"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 4H34V14H16V24H28V32H16V52H6Z" fill="url(#lfm)"/>
+  <path d="M26 4H34V14H26Z" fill="url(#lff)"/>
+  <path d="M22 24H28V32H22Z" fill="#1746D1"/>
+  <path d="M16 4V52" stroke="#20242D" stroke-opacity=".35" stroke-width="1"/>
+  <path d="M6 4H34V14H16V24H28V32H16V52H6Z" fill="none" stroke="#FF6422" stroke-width="1.1"/>
+  <path d="M6 4H34" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1"/>
+</svg><span class="wm"><b>فورما</b><span>للصناعات المعدنية</span></span></a>
+    <p style="margin:16px 0 0;font-size:13.5px;line-height:1.65;opacity:.65;max-width:32ch">
+      المدينة الصناعية الثانية، الرياض. تصنيع معدني من المخطط الهندسي إلى التسليم.
+    </p>
+    <p style="margin:14px 0 0"><span class="demo">موقع تجريبي — بيانات افتراضية</span></p>
+   </div>
+   <div class="ftr-col"><h4>المنتجات</h4><a href="products.html">الكتالوج الكامل</a><a href="configurator.html">خصّص منتجك</a><a href="catalogue.html">تحميل الكتالوج</a></div><div class="ftr-col"><h4>القدرات</h4><a href="capabilities.html">قدرات المصنع</a><a href="equipment.html">المعدات</a><a href="quality.html">الجودة والاعتمادات</a></div><div class="ftr-col"><h4>المصنع</h4><a href="about.html">من نحن</a><a href="projects.html">المشاريع</a><a href="sectors.html">القطاعات</a><a href="careers.html">الوظائف</a></div><div class="ftr-col"><h4>العمل</h4><a href="rfq.html">طلب عرض سعر</a><a href="portal.html">بوابة العملاء</a><a href="track.html">متابعة أمر</a><a href="admin.html">لوحة الإدارة</a></div>
+  </div>
+  <div class="ftr-bar">
+   <span>© 2026 فورما للصناعات المعدنية — نسخة تجريبية</span>
+   <span style="display:flex;gap:18px;flex-wrap:wrap">
+    <a href="policies.html">السياسات</a>
+    <a href="privacy.html">الخصوصية</a>
+    <a href="contact.html">التواصل</a>
+   </span>
+  </div>
+  <div class="ftr-word" aria-hidden="true">FORMA</div>
+ </div>
+</footer>
+</body></html>
