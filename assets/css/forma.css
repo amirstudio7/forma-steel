@@ -1,3 +1,8 @@
+/* Full-coverage Arabic faces (complete mark positioning, no unicode-range splitting) */
+@font-face{font-family:'AlexandriaF';src:url(../fonts/Alexandria-VF.ttf) format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'PlexArabicF';src:url(../fonts/PlexArabic-Regular.ttf) format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'PlexArabicF';src:url(../fonts/PlexArabic-SemiBold.ttf) format('truetype');font-weight:600;font-style:normal;font-display:swap}
+
 /* ==========================================================================
    FORMA STEEL — design system
    Palette: Industrial Orange #FF6422 · Cobalt #1746D1 · Steel #A6ADB8
@@ -18,8 +23,8 @@
 
   --f-disp:'Barlow Condensed','Alexandria',system-ui,sans-serif;
   --f-body:'Space Grotesk','IBM Plex Sans Arabic',system-ui,sans-serif;
-  --f-ar-disp:'Alexandria','Barlow Condensed',system-ui,sans-serif;
-  --f-ar-body:'IBM Plex Sans Arabic','Space Grotesk',system-ui,sans-serif;
+  --f-ar-disp:'AlexandriaF','Alexandria','Barlow Condensed',system-ui,sans-serif;
+  --f-ar-body:'PlexArabicF','IBM Plex Sans Arabic','Space Grotesk',system-ui,sans-serif;
   --f-num:'Rajdhani','Space Grotesk',ui-monospace,sans-serif;
 
   --pad:clamp(18px,4.2vw,72px);
